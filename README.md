@@ -24,8 +24,8 @@ I'm a B.Tech CSE student who genuinely enjoys programming and understanding.</p>
 <table width="100%">
 <tr>
 <td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · Python · JavaScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>H repositories · 9 stars<!-- PUBLIC_PROOF_END --></p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>Z1 contributions · 40 active days<!-- MOMENTUM_END --></p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p><!-- PUBLIC_PROOF_START -->9 repositories · 7 stars<!-- PUBLIC_PROOF_END --></p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p><!-- MOMENTUM_START -->306 contributions · 35 active days<!-- MOMENTUM_END --></p></td>
 </tr>
 </table>
 
@@ -37,9 +37,9 @@ I'm a B.Tech CSE student who genuinely enjoys programming and understanding.</su
 <table width="100%">
 <!-- GLANCE_START -->
 <tr>
-<td width="25%" align="center"><strong>10</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>9</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>321</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>9</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>7</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>306</strong><br /><sub>Contributions</sub></td>
 <td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
 </tr>
 <!-- GLANCE_END -->
@@ -47,8 +47,8 @@ I'm a B.Tech CSE student who genuinely enjoys programming and understanding.</su
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&v=recruiter-stats-1&mode=light&amp;cb=2026-12-06" />
-  <img src="https://www.gitskins.com/api/section/stats?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&v=recruiter-stats-1&mode=dark&amp;cb=2026-12-06" width="100%" alt="Anmol Kumar GitHub proof metrics" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Anmol Kumar GitHub proof metrics" />
 </picture>
 </p>
 
@@ -58,8 +58,8 @@ I'm a B.Tech CSE student who genuinely enjoys programming and understanding.</su
 <tr>
 <td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&repos=anmolop97%2FMy-portfolio..%2Canmolop97%2FPISTON-STUDIO%2Canmolop97%2FCoditech%2Canmolop97%2FAgent-Skills&v=recruiter-projects-1&mode=light&amp;cb=2026-12-06" />
-  <img src="https://www.gitskins.com/api/section/projects?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&repos=anmolop97%2FMy-portfolio..%2Canmolop97%2FPISTON-STUDIO%2Canmolop97%2FCoditech%2Canmolop97%2FAgent-Skills&v=recruiter-projects-1&mode=dark&amp;cb=2026-12-06" width="100%" alt="Anmol Kumar selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&repos=anmolop97%2FMy-portfolio..%2Canmolop97%2FPISTON-STUDIO%2Canmolop97%2FCoditech%2Canmolop97%2FAgent-Skills&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&repos=anmolop97%2FMy-portfolio..%2Canmolop97%2FPISTON-STUDIO%2Canmolop97%2FCoditech%2Canmolop97%2FAgent-Skills&v=recruiter-projects-1&mode=dark" width="100%" alt="Anmol Kumar selected projects" />
 </picture>
 </td>
 <td width="42%" valign="top">
@@ -83,8 +83,8 @@ I'm a B.Tech CSE student who genuinely enjoys programming and understanding.</su
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&v=recruiter-stack-1&mode=light&amp;cb=2026-12-06" />
-  <img src="https://www.gitskins.com/api/section/stack?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&v=recruiter-stack-1&mode=dark&amp;cb=2026-12-06" width="100%" alt="Anmol Kumar technology stack" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Anmol Kumar technology stack" />
 </picture>
 </p>
 
@@ -93,9 +93,9 @@ I'm a B.Tech CSE student who genuinely enjoys programming and understanding.</su
 <tr>
 <td width="20%" align="center"><strong>TypeScript</strong><br /><sub>60% of public code</sub></td>
 <td width="20%" align="center"><strong>Python</strong><br /><sub>31% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>4% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>3% of public code</sub></td>
 <td width="20%" align="center"><strong>HTML</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>MDX</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
 </tr>
 <!-- LANGS_END -->
 </table>
@@ -104,8 +104,8 @@ I'm a B.Tech CSE student who genuinely enjoys programming and understanding.</su
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&v=recruiter-heatmap-1&mode=light&amp;cb=2026-12-06" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&v=recruiter-heatmap-1&mode=dark&amp;cb=2026-12-06" width="100%" alt="Anmol Kumar contribution activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Anmol Kumar contribution activity" />
 </picture>
 </p>
 
