@@ -81,7 +81,11 @@ def replace_block(content: str, marker: str, replacement: str) -> str:
     )
     if not pattern.search(content):
         raise ValueError(f"Marker {marker} not found in README.md")
-    return pattern.sub(rf"\1{replacement}\2", content, count=1)
+    return pattern.sub(
+        lambda m: f"{m.group(1)}{replacement}{m.group(2)}",
+        content,
+        count=1,
+    )
 
 
 def update_gitskins_cache_buster(content: str, stamp: str) -> str:
