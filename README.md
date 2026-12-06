@@ -1,5 +1,3 @@
-## Profile
-
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=anmolop97"><img src="https://www.gitskins.com/api/section/hero?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4" alt="anmolop97 hero visual" /></a>
 </p>
