@@ -37,5 +37,3 @@ I'm a B.Tech CSE student who genuinely enjoys programming and understanding.
 </p>
 
 <a href="https://github.com/anmolop97">GitHub</a> · <a href="https://portfolio-anmol.pages.dev/">Website</a>
-
-<p align="center"><sub>Anmol Kumar · <a href="https://www.gitskins.com/readme-generator?template=community-ashish-singh-chauhan-vfvk">Ashish Singh Chauhan</a> template by <a href="https://www.gitskins.com/creators/ashish11-cyber">@ashish11-cyber</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=anmolop97">GitSkins</a></sub></p>
