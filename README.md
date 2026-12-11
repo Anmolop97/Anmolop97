@@ -21,7 +21,7 @@ I'm a B.Tech CSE student who genuinely enjoys programming and understanding.
 ## Signals
 
 <table>
-<!-- SIGNALS_START --><tr><td align="center"><b>10</b><br/><sub>repos</sub></td><td align="center"><b>9</b><br/><sub>stars</sub></td><td align="center"><b>323</b><br/><sub>contributions</sub></td></tr><!-- SIGNALS_END -->
+<!-- SIGNALS_START --><tr><td align="center"><b>10</b><br/><sub>repos</sub></td><td align="center"><b>9</b><br/><sub>stars</sub></td><td align="center"><b>329</b><br/><sub>contributions</sub></td></tr><!-- SIGNALS_END -->
 </table>
 
 ## Projects
