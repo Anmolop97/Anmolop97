@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=anmolop97"><img src="https://www.gitskins.com/api/section/hero?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&amp;cb=2026-12-11" alt="anmolop97 hero visual" /></a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=anmolop97"><img src="https://www.gitskins.com/api/section/hero?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&amp;cb=2026-12-12" alt="anmolop97 hero visual" /></a>
 </p>
 
 **Anmol Kumar** · Frontend or full-stack engineer
@@ -27,13 +27,13 @@ I'm a B.Tech CSE student who genuinely enjoys programming and understanding.
 ## Projects
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&amp;cb=2026-12-11" alt="anmolop97 projects visual" />
+  <img src="https://www.gitskins.com/api/section/projects?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&amp;cb=2026-12-12" alt="anmolop97 projects visual" />
 </p>
 
 ## Contact
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&amp;cb=2026-12-11" alt="anmolop97 social visual" />
+  <img src="https://www.gitskins.com/api/section/social?username=anmolop97&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F286322151%3Fu%3Df237195e61a42e496b4f2abe33f168626e28ad69%26v%3D4&amp;cb=2026-12-12" alt="anmolop97 social visual" />
 </p>
 
 <a href="https://github.com/anmolop97">GitHub</a> · <a href="https://portfolio-anmol.pages.dev/">Website</a>
